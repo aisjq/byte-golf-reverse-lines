@@ -1,0 +1,1 @@
+let f=require("fs"),n=f.readdirSync("/input")[0],s=f.readFileSync("/input/"+n)+"";f.writeFileSync("/output/"+n.slice(0,-3)+".out",s.replace(/[^\n]+/g,l=>[...l].reverse().join(""))+(/[^\n]$/.test(s)?"\n":""))
